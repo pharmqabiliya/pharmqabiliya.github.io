@@ -362,11 +362,19 @@ html {
                        <div style="position: relative; text-align: center;">
 <img src="img/blog/details/details-pic1.jpg" alt="pharmacy owner" title="Yassin" style=" filter: drop-shadow(8px 8px 10px gray);">
 <p style="position: absolute;  top: 50%;  left: 50%;  transform: translate(-50%, -50%);   text-align: center;  font-size: 58px;  color:white; text-shadow:2px 2px 4px #000000;" class="fa"><a href="#gallery-1" style="color:white; " > &#xf04b; </a></p>
-          </div>  <br /> <br /> 
+          </div>  <br /> 
 <div style="display:none">
 <a href="img/blog/details/details-pic1.jpg" data-fancybox="gallery" data-caption="Yassin" title="Yassin">1,</a>
 <a href="img/blog/details/details-pic7.jpg" data-fancybox="gallery" data-caption="Pharmacy Qabiliya" title="Pharmacy Qabiliya">2,</a>
 </div> 
+<center>
+<button onclick="textToSpeech()" id="speakBtn" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp;
+<button onclick="pause()" id="pauseBtn" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp;
+<button onclick="cancel()" id="cancelBtn" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04d; </button> </center>
+			    
+<p style="display:none" id="text">Hi Yassin, tell us a little bit about yourself. After graduating in 2016, I started working at a local pharmacy in Spain. I quickly gained good experience performing a wide variety of pharmaceutical roles. In 2021 I got a job offer in Málaga. In that position, I was able to learn how to manage a high-volume pharmacy with more complex orders and a larger team. In 2023, I opened my own pharmacy in Morocco. From which institution did you obtain your Doctor of Pharmacy PharmD degree? Faculty of Pharmacy, University of Granada, Spain. What educational path did you follow to become a pharmacy owner? After graduating from a Spanish high school in Tetouan MOR, I applied to the Doctor of Pharmacy program at the University of Granada, Spain. What is a typical day like for a pharmacist? There are very few days that run the same way. If anything, there are seasonal patterns. For example, summer is poison ivy, bug bites, lice, wound and sunburn time. The diversity of each day, although sometimes exhausting, is one of the best parts of being a community pharmacist. It keeps you on your toes and alert at all times. What factors should students consider when choosing a pharmacy degree institution? I strongly believe that it is important to expose yourself to the profession before entering it. It's also important to do your research, ask questions, and try to learn more at your local hospital or other places where you can find a pharmacist. Why do you think international students looking to study pharmacy should go to Spain? I think Spain is a beautiful country to start with, full with interesting and diverse people. How do you stay up to date with the latest developments in pharmacy? I find that talking directly to those who are making changes is the best way to stay up to date. Conferences are also a great way to meet people and learn how they've implemented new programs in their work environment. Sometimes, all you need is a little guidance to help you get there. What is the best and worst thing about your job? The best thing about retail pharmacy is the people, and the worst thing is the people. Being able to help someone better manage their condition, for example, is a great feeling, but being yelled at for not renewing a prescription isn't so great. But I look for two things in my day-to-day life that make me feel successful: a hearty laugh and the feeling of really helping someone, making their day better. What advice would you have liked to receive from a professional while you were still a student? I received a lot of good advice as a student. It's very helpful to meet a pharmacist during college to talk, share ideas, and discuss current issues. I encourage students to enthusiastically engage in their pharmacy program, they will learn a lot outside of the classroom and make great friends along the way. Describe the most exciting or rewarding aspect of your role in pharmacy practice. The most rewarding aspect of my job is combining my experience in pharmacy with my entrepreneurial and healthcare background to impact thousands of people. What is a typical workday like for a pharmacy owner? When you work as a pharmacist, you are responsible for ensuring that each patient receives the correct medication and understands what they are taking. These consultations should be conducted every time a new prescription is dispensed. Describe the most challenging aspect of your position. I think the most difficult thing in pharmacy is communication, especially in retail pharmacy. Many patients come in every day to pick up new medications, and with each one, the pharmacist has to offer advice on what the drug is for, the dosage, how to take it, and any possible side effects. A patient can be very rude and yell at you, and it's nothing personal. What do you like least about being a pharmacist? Although I generally enjoy my job, working with many difficult clients can be exhausting. However, I remind myself that when I’m in pain or worried about myself or a loved one, I’m not always nice either. This helps me focus on being kind and making their days better, instead of focusing on my irritation. How can someone learn more about career opportunities for pharmacists? Almost every sector has gone virtual, especially since the covid-19 pandemic. However, pharmacy has been one of the biggest laggards in terms of innovation and slow digital adoption. When managing a pharmacy as a business, what are the most important aspects to consider? When running a pharmacy, it's important to ensure patients receive the best service and experience. Patients are the top priority in a pharmaceutical business, and it's important to maintain a strong relationship with them. What advice would you give to a pharmacy student interested in a similar position in the future? Keep an open mind and try to identify the problems patients face on a daily basis. That's the foundation of a startup's ideation process: identifying a problem and finding a scalable solution. I suggest that pharmacists and pharmacy students learn more about entrepreneurship and how to use technology to solve health problems. What general advice would you give to a student interested in a career in pharmacy? I think the PharmD program is a very versatile degree. Becoming a pharmacist allows you to become an expert in medicine and opens the door to careers in consulting, entrepreneurship and more. It’s a fantastic career, no matter your interests! Btw, check out our free e-learning app. Share a short story about a time you had a positive impact in your role as a pharmacist. Dispensing prescriptions during the pandemic has been a highlight of my career as a pharmacist. I am confident that the large amount of medicines delivered has helped prevent the spread. 
+</p>
+<br />			    
                         <p> <br />
 <strong>Hi Yassin, tell us a little bit about yourself... </strong><br /><br /> After graduating in 2016, I started working at a local pharmacy in Spain. I quickly gained good experience performing a wide variety of pharmaceutical roles. In 2021 I got a job offer in Málaga. In that position, I was able to learn how to manage a high-volume pharmacy with more complex orders and a larger team. In 2023, I opened my own pharmacy in Morocco. <br /> <br />
 <strong>From which institution did you obtain your Doctor of Pharmacy PharmD degree?</strong><br /> <br /> Faculty of Pharmacy, University of Granada, Spain.<br /> <br />
@@ -664,7 +672,46 @@ $(document).ready(function() {
 </script>
 
 
+<script>
 
+function textToSpeech()
+{
+   const speech = new SpeechSynthesisUtterance();
+  let convert = document.getElementById("text").innerHTML;
+
+    speech.text = convert;
+
+    speech.lang = 'en-US';
+   
+    speech.volume = 1;
+    speech.rate = 1;
+
+      
+
+    speechSynthesis.speak(speech);
+}
+
+
+
+function pause()
+{
+    speechSynthesis.pause();
+}
+
+
+
+function stop()
+{
+    speechSynthesis.cancel();
+}
+
+speakBtn.addEventListener('click', textToSpeech);
+pauseBtn.addEventListener('click', pause);
+cancelBtn.addEventListener('click', stop);
+
+
+</script>
+	
 
 </body>
 

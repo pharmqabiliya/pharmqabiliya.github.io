@@ -477,12 +477,12 @@ html {
             <div class="row">
                 <div class="col-lg-6 col-md-6 col-sm-6">
                     <div class="banner__pic">
-                        <img src="img/banner/banner-1.jpg" alt="la roche posay">
+                        <img src="img/banner/banner-1.jpg" alt="la roche posay" style=" filter: drop-shadow(8px 8px 10px gray);">
                     </div>
                 </div>
                 <div class="col-lg-6 col-md-6 col-sm-6">
                     <div class="banner__pic">
-                        <img src="img/banner/banner-2.jpg" alt="vichy">
+                        <img src="img/banner/banner-2.jpg" alt="vichy" style=" filter: drop-shadow(8px 8px 10px gray);">
                     </div>
                 </div>
             </div>
@@ -788,11 +788,12 @@ html {
               <div class="blog__details__text">
 
  <p style="font-size:60%;">  <button onclick="textToSpeech()" id="speakBtn" title="Play" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="resume()"  id="resumeBtn" title="Continue" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04e; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="cancel()"  id="cancelBtn" title="Pause" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
 <button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04d; </button> </p>
 
-<p style="display:none;" id="text"> Pharmacie Qabiliya est une pharmacie agréée fondée en 2023 à Martil par Dr Yassine El Jebari, docteur en pharmacie diplômé de l'Université de Grenade, Espagne. Nos patients et nos clients sont notre priorité absolue. Nos produits et nos services de santé sont de la plus haute qualité, y compris le dépistage de la pression artérielle et du diabète pour les maladies chroniques, ainsi que la surveillance du cholestérol et du cœur. Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmacie et de beauté préférés dans notre magasin à Martil. 
+<p style="display:none;" id="text" > Pharmacie Qabiliya est une pharmacie agréée fondée en 2023 à Martil par Dr Yassine El Jebari, docteur en pharmacie diplômé de l'Université de Grenade, Espagne. 
+	Nos patients et nos clients sont notre priorité absolue. Nos produits et nos services de santé sont de la plus haute qualité, y compris le dépistage de la pression artérielle et du diabète pour les maladies chroniques, ainsi que la surveillance du cholestérol et du cœur. 
+	Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmacie et de beauté préférés dans notre magasin à Martil. 
 </p>
                 <p > Pharmacie Qabiliya est une pharmacie agréée fondée en 2023 à Martil par Dr Yassine El Jebari, docteur en pharmacie diplômé de l'Université de Grenade, Espagne. <br /><br />Nos patients et nos clients sont notre priorité absolue. Nos produits et nos services de santé sont de la plus haute qualité, y compris le dépistage de la pression artérielle et du diabète pour les maladies chroniques, ainsi que la surveillance du cholestérol et du cœur. <br /><br />Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmacie et de beauté préférés dans notre magasin à Martil.  </p>
               </div>
@@ -813,7 +814,7 @@ html {
                                 <div align="left"><div class="blog__details__widget">
                                     <ul>
                                         <br /><li><span>Docteur en Pharmacie</span> Université de Grenade, Espagne </li>
-                                        <li><span>Langues</span> AR ES FR EN</li>
+                                        <li><span>Langues</span>: AR ES FR EN</li>
                                     </ul>
                                     <div class="blog__details__social">
                                             
@@ -1156,6 +1157,7 @@ $(document).ready(function() {
 function textToSpeech()
 {
    const speech = new SpeechSynthesisUtterance();
+  let voices = speechSynthesis.getVoices();
   let convert = document.getElementById("text").innerHTML;
 
     speech.text = convert;
@@ -1164,8 +1166,12 @@ function textToSpeech()
    
     speech.volume = 1;
     speech.rate = 1;
+    speech.pitch = 1;
+    speech.voice = speechSynthesis.getVoices().find(voice => /fr(-|_)FR/.test(voice.lang));
 
-      
+    speech.onstart = function (event) {
+    setTimeout(function(){window.speechSynthesis.cancel();},44000);
+    };
 
     speechSynthesis.speak(speech);
     window.speechSynthesis.speak(speech);

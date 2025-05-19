@@ -343,7 +343,7 @@ html {
                             </div>
                         </div>
                         <div class="blog__sidebar__item">
-                            <h4>Search By</h4>
+                            <h4>Search </h4>
                             <div class="blog__sidebar__item__tags">
                                 <a href="#">Health</a>
                                 <a href="#">Beauty</a>
@@ -357,7 +357,7 @@ html {
                 </div>
                 <div class="col-lg-8 col-md-7 order-md-1 order-1">
                     <div class="blog__details__text">
-                        <h3>An interview with a pharmacist</h3> <br /> <br /> <br />
+                        <h3>An interview with a pharmacist</h3> <br /> 
 			    
                        <div style="position: relative; text-align: center;">
 <img src="img/blog/details/details-pic1.jpg" alt="pharmacy owner" title="Yassin" style=" filter: drop-shadow(8px 8px 10px gray);">
@@ -369,8 +369,7 @@ html {
 </div> 
 
 <center> <p style="font-size:60%;"> <button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp;  &nbsp;
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="resume()"  id="resumeBtn" title="Continue listening after pause, resume the speech" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04e; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="cancel()"  id="cancelBtn" title="Pause" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
 <button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04d; </button> </p> </center>
 			    
 <p style="display:none;" id="text">An interview with a pharmacist. Explore the essential contributions of pharmacists to the health-system through this engaging interview with Yassin, a doctor of pharmacy from the University of Granada, Spain. 
@@ -439,7 +438,7 @@ I think the most difficult thing in pharmacy is communication, especially in ret
                                 <div class="blog__details__widget">
                                     <ul>
                                         <br /><li><span>Doctor of Pharmacy</span> PharmD, University Of Granada, Spain</li>
-                                        <li><span>Languages:</span> AR ES FR EN</li>
+                                        <li><span>Languages</span>: AR ES FR EN</li>
                                     </ul>
                                     <div class="blog__details__social">
                                           
@@ -702,6 +701,7 @@ $(document).ready(function() {
 function textToSpeech()
 {
    const speech = new SpeechSynthesisUtterance();
+   let voices = speechSynthesis.getVoices();
   let convert = document.getElementById("text").innerHTML;
 
     speech.text = convert;
@@ -711,7 +711,9 @@ function textToSpeech()
     speech.volume = 1;
     speech.rate = 1;
 
-      
+    speech.onstart = function (event) {
+setTimeout(function(){window.speechSynthesis.cancel();},313000);
+};
 
     speechSynthesis.speak(speech);
     window.speechSynthesis.speak(speech);

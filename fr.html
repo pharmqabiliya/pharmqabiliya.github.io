@@ -1164,14 +1164,10 @@ function textToSpeech()
 
     speech.lang = 'fr-FR;
    
-    speech.volume = 1;
-    speech.rate = 1;
-    speech.pitch = 1;
+    
     speech.voice = speechSynthesis.getVoices().find(voice => /fr(-|_)FR/.test(voice.lang));
 
-    speech.onstart = function (event) {
-    setTimeout(function(){window.speechSynthesis.cancel();},44000);
-    };
+   
 
     speechSynthesis.speak(speech);
     window.speechSynthesis.speak(speech);

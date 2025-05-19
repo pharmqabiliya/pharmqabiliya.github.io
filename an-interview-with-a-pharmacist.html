@@ -369,9 +369,12 @@ html {
 </div> 
 
 <center> <p style="font-size:60%;"> <button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp;  &nbsp;
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf051; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04d; </button> </p> </center>
+<button onclick="cancel()" id="cancelBtn" title="Pause" class='fa' style="border:none; background:transparent; color:lightgray;">  &#xf04c; </button> &nbsp; &nbsp;  &nbsp;
+<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04d; </button> 
+<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style=" display:none; border:none; background:transparent; color:lightgray;"> &#xf04c; </button> 
+<button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style="display:none; border:none; background:transparent; color:lightgray;"> &#xf051; </button> 
+
+</p> </center>
 			    
 <p style="display:none;" id="text">An interview with a pharmacist. Explore the essential contributions of pharmacists to the health-system through this engaging interview with Yassin, a doctor of pharmacy from the University of Granada, Spain. 
 Hi Yassin, tell us a little bit about yourself.
@@ -702,7 +705,6 @@ $(document).ready(function() {
 function textToSpeech()
 {
    const speech = new SpeechSynthesisUtterance();
-   let voices = speechSynthesis.getVoices();
   let convert = document.getElementById("text").innerHTML;
 
     speech.text = convert;

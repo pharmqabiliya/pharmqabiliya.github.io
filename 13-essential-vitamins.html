@@ -359,11 +359,11 @@ html {
                         <h3>13 essential vitamins your body needs</h3> <br />
                         <img src="img/blog/details/details-pic5.jpg" alt="vitamins" style=" filter: drop-shadow(8px 8px 10px gray);"> <br /><br />
 
-<center> <p style="font-size:60%;"> <button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp;  &nbsp;
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="  border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp;  &nbsp;
-<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04d; </button> &nbsp; &nbsp;  &nbsp;
-	<button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style=" border:none; background:transparent; color:lightgray;"> &#xf051; </button> 
-
+<center> <p style="font-size:60%;"> 
+<button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf051; </button>
 </p> </center>
 
 <p style="display:none;" id="text"> 13 essential vitamins your body needs. Vitamins are essential nutrients that your body needs to function. There are a number of vitamins you need to stay healthy, each of which you can get from eating a balanced diet.
@@ -720,6 +720,10 @@ function textToSpeech()
 }
 
 
+function stop()
+{
+    speechSynthesis.cancel();
+}
 
 function pause()
 {
@@ -732,16 +736,10 @@ function resume()
     speechSynthesis.resume();
 }
 
-
-function stop()
-{
-    speechSynthesis.cancel();
-}
-
 speakBtn.addEventListener('click', textToSpeech);
+cancelBtn.addEventListener('click', stop);
 pauseBtn.addEventListener('click', pause);
 resumeBtn.addEventListener('click', resume);
-cancelBtn.addEventListener('click', stop);
 
 
 </script>

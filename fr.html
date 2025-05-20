@@ -787,10 +787,11 @@ html {
               
               <div class="blog__details__text">
 
- <p style="font-size:60%;">  <button onclick="textToSpeech()" id="speakBtn" title="Play" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button>  &nbsp; &nbsp; &nbsp;
-<button onclick="resume()"  id="resumeBtn" title="Reprise" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf051; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04d; </button>
+ <p style="font-size:60%;">  
+<button onclick="textToSpeech()" id="speakBtn" title="Play" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="resume()"  id="resumeBtn" title="Reprise" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf051; </button>
  </p>
 
 <p style="display:none;" id="text" > Pharmacie Qabiliya est une pharmacie agréée fondée en 2023 à Martil par Dr Yassine El Jebari, docteur en pharmacie diplômé de l'Université de Grenade, Espagne. 
@@ -1173,6 +1174,11 @@ let convert = document.getElementById("text").innerHTML;
 
 
 
+function stop()
+{
+    speechSynthesis.cancel();
+}
+
 function pause()
 {
     speechSynthesis.pause();
@@ -1184,16 +1190,10 @@ function resume()
     speechSynthesis.resume();
 }
 
-
-function stop()
-{
-    speechSynthesis.cancel();
-}
-
 speakBtn.addEventListener('click', textToSpeech);
+cancelBtn.addEventListener('click', stop);
 pauseBtn.addEventListener('click', pause);
 resumeBtn.addEventListener('click', resume);
-cancelBtn.addEventListener('click', stop);
 
 
 </script>

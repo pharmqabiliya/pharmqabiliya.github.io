@@ -1177,9 +1177,6 @@ function textToSpeech()
     speech.volume = 1;
     speech.rate = 1;
 
-    speech.onstart = function (event) {
-setTimeout(function(){window.speechSynthesis.cancel();},35000);
-};
       
 
     speechSynthesis.speak(speech);

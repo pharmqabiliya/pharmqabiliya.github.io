@@ -359,10 +359,11 @@ html {
                         <h3>How to create healthy habits</h3> <br />
                         <img src="img/blog/details/details-pic2.jpg" alt="healthy" style=" filter: drop-shadow(8px 8px 10px gray);"> <br /> <br />
 
-<center> <p style="font-size:60%;"> <button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp;  &nbsp;
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="  border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp;  &nbsp;
-<button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style=" border:none; background:transparent; color:lightgray;"> &#xf051; </button> &nbsp; &nbsp;  &nbsp;
-<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04d; </button> 
+<center> <p style="font-size:60%;"> 
+<button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf051; </button>
 </p> </center>
 
 <p style="display:none;" id="text"> How to create healthy habits. Adopting a healthy lifestyle has so many benefits. From preventing health problems and living longer to reduced stress and a happier mindset, there’s tons of reasons why making healthier choices is worth it. Changing any habit can be difficult but the good news is that there are plenty of proven ways to help you reach your goal and build a better lifestyle.
@@ -730,6 +731,10 @@ function textToSpeech()
 }
 
 
+function stop()
+{
+    speechSynthesis.cancel();
+}
 
 function pause()
 {
@@ -742,16 +747,10 @@ function resume()
     speechSynthesis.resume();
 }
 
-
-function stop()
-{
-    speechSynthesis.cancel();
-}
-
 speakBtn.addEventListener('click', textToSpeech);
+cancelBtn.addEventListener('click', stop);
 pauseBtn.addEventListener('click', pause);
 resumeBtn.addEventListener('click', resume);
-cancelBtn.addEventListener('click', stop);
 
 
 </script>

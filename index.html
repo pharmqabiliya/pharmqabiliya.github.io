@@ -797,8 +797,8 @@ html {
               
               <div class="blog__details__text"> 
 <p style="font-size:60%;">  <button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
 <button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04d; </button> &nbsp; &nbsp; &nbsp;
+<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
 <button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf051; </button> 
  </p>
 
@@ -1182,7 +1182,6 @@ function textToSpeech()
     speechSynthesis.speak(speech);
 }
 
-
 function pause()
 {
     speechSynthesis.pause();
@@ -1199,9 +1198,9 @@ function stop()
 }
 
 speakBtn.addEventListener('click', textToSpeech);
+cancelBtn.addEventListener('click', stop);
 pauseBtn.addEventListener('click', pause);
 resumeBtn.addEventListener('click', resume);
-cancelBtn.addEventListener('click', stop);
 
 
 </script>

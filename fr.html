@@ -787,20 +787,26 @@ html {
               
               <div class="blog__details__text">
 
- <p style="font-size:80%;">  
+ <p style="font-size:50%;">  
 <button onclick="textToSpeech()" id="speakBtn" title="Play" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04b; </button> &nbsp; &nbsp; &nbsp;
 <button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
 <button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
 <button onclick="resume()"  id="resumeBtn" title="Reprise" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf051; </button>
  </p>
+<p style="display:none;" id="text" > 
+Pharmacie Qabiliya est une pharmacie agréée fondée en 2023 à Martil par Dr Yassine El Jebari, docteur en pharmacie diplômé de l'Université de Grenade, Espagne. 
+Nos patients et nos clients sont notre priorité absolue. Nos produits et nos services de santé sont de la plus haute qualité, y compris le dépistage de la pression artérielle et du diabète pour les maladies chroniques, ainsi que la surveillance du cholestérol et du cœur. 
+Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmacie et de beauté préférés dans notre magasin à Martil. </p>
 
-<audio controls >  <source src="assets/intro-fr.mp3" type="audio/mpeg"> Your browser does not support the audio element. </audio>   <br /> <br />
+<audio id="myAudio">  <source src="assets/intro-fr.mp3" type="audio/mpeg"> Your browser does not support the audio element. </audio> 
+<style> audio::-webkit-media-controls {display: none;} </style>
 
-<p style="display:none;" id="text" > Pharmacie Qabiliya est une pharmacie agréée fondée en 2023 à Martil par Dr Yassine El Jebari, docteur en pharmacie diplômé de l'Université de Grenade, Espagne. 
-	Nos patients et nos clients sont notre priorité absolue. Nos produits et nos services de santé sont de la plus haute qualité, y compris le dépistage de la pression artérielle et du diabète pour les maladies chroniques, ainsi que la surveillance du cholestérol et du cœur. 
-	Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmacie et de beauté préférés dans notre magasin à Martil. 
-</p>
-                <p > Pharmacie Qabiliya est une pharmacie agréée fondée en 2023 à Martil par Dr Yassine El Jebari, docteur en pharmacie diplômé de l'Université de Grenade, Espagne. <br /><br />Nos patients et nos clients sont notre priorité absolue. Nos produits et nos services de santé sont de la plus haute qualité, y compris le dépistage de la pression artérielle et du diabète pour les maladies chroniques, ainsi que la surveillance du cholestérol et du cœur. <br /><br />Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmacie et de beauté préférés dans notre magasin à Martil.  </p>
+<button type="button" onclick="aud_play_pause()" title="Play/Pause" class='fa' style="font-size:80%; border:none; background:transparent; color:lightgray;" > &#xf04b; &nbsp; &#xf04c; </button>  
+<br /> <br />
+
+<p > Pharmacie Qabiliya est une pharmacie agréée fondée en 2023 à Martil par Dr Yassine El Jebari, docteur en pharmacie diplômé de l'Université de Grenade, Espagne. <br /><br />
+Nos patients et nos clients sont notre priorité absolue. Nos produits et nos services de santé sont de la plus haute qualité, y compris le dépistage de la pression artérielle et du diabète pour les maladies chroniques, ainsi que la surveillance du cholestérol et du cœur. <br /><br />
+Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmacie et de beauté préférés dans notre magasin à Martil.  </p>
               </div>
              <div class="blog__details__content">
                         <div class="row">
@@ -1197,9 +1203,19 @@ cancelBtn.addEventListener('click', stop);
 pauseBtn.addEventListener('click', pause);
 resumeBtn.addEventListener('click', resume);
 
-
 </script>
-	
+
+<script>
+function aud_play_pause() {
+  var myAudio = document.getElementById("myAudio");
+  if (myAudio.paused) {
+    myAudio.play();
+  } else {
+    myAudio.pause();
+  }
+}
+</script>
+
 
 </body>
 

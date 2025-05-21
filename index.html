@@ -93,8 +93,8 @@ html {
         </div>
         <div class="humberger__menu__cart">
             <ul>
-                <li> <i class="fa fa-glo"></i>  </li>
-                <li> <i  class="fa fa-glob"></i> </li>
+                <li> <i onclick="window.print()" class="fa fa-print"></i>  </li> &nbsp;
+                <li> <i  onclick="myFunction()" class="fa fa-adjust"></i> </li>
             </ul>
             <div class="header__cart__price">     </div>
         </div>
@@ -129,7 +129,7 @@ html {
             <a href="https://wa.me/212634876190" target="_blank"><i class="fa fa-whatsapp"></i></a>
             <a href="https://m.me/pharmqabiliya" target="_blank"><i class="fa fa-comment-o"></i></a>
             <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a>
-                            <a href="https://wa.me/?text=https://pharmqabiliya.github.io" target="_blank"><i class="fa fa-share-alt"></i></a>
+                            <a href="https://wa.me/?text=https://pharmqabiliya.github.io" target="_blank"><i class="fa fa-share-alt" id="share-btn"></i></a>
                             <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-android"></i></a>
 		<a href="https://maps.app.goo.gl/JTWxGczCxyYJhpKt9" target="_blank"><i class="fa fa-map-marker"></i></a>
         </div>
@@ -1037,7 +1037,7 @@ html {
                             <a href="https://instagram.com/pharm_qabiliya" target="_blank"><i class="fa fa-instagram"></i></a>
                             <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a>
                             <a href="feed.xml" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-rss"></i></a>
-                            <a href="https://wa.me/?text=https://pharmqabiliya.github.io" target="_blank"><i class="fa fa-share-alt"></i></a>
+                            <a href="https://wa.me/?text=https://pharmqabiliya.github.io" target="_blank"><i class="fa fa-share-alt" id="share-btn"></i></a>
                             <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-android"></i></a>
 			    <a href="https://maps.app.goo.gl/JTWxGczCxyYJhpKt9" target="_blank"><i class="fa fa-map-marker"></i></a>
                         </div>
@@ -1206,10 +1206,53 @@ cancelBtn.addEventListener('click', stop);
 pauseBtn.addEventListener('click', pause);
 resumeBtn.addEventListener('click', resume);
 
+</script>
+
+ <script>
+        
+const shareData = {
+  title: "Pharmacy Qabiliya",
+  text: "Pharmacy Qabiliya",
+   url: "https://pharmqabiliya.github.io/",
+};
+
+const shareBtn = document.getElementById("share-btn");
+
+shareBtn.addEventListener("click", async () => {
+
+  if (navigator.share) {
+
+    try {
+      await navigator.share(shareData);
+      console.log("Data shared successfully");
+    } catch (err) {
+
+      console.error("Error while sharing:", err);
+    }
+  } else {
+
+    console.log("Web Share API not supported");
+  }
+});
+
+    </script>
+
+<script>
+
+function myFunction() {
+   var element = document.body; 
+   element.classList.toggle("dark-mode");
+}
 
 </script>
 
-
+<style>
+.dark-mode {
+  background-color: #3A4743;
+    color: gray;
+opacity: 70%;
+}
+</style>
 
 </body>
 

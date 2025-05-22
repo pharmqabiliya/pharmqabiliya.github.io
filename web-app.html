@@ -10,8 +10,8 @@
       <meta http-equiv="X-UA-Compatible" content="ie=edge">
 
 <title>PharmD App - Free eLearning</title>
-    <meta name="description" content="eLearning platform of pharm_qabiliya, an android free education application in english for everyone.">
-    <meta name="keywords" content="PharmD App, web app, PharmD application, pharmacy, parapharmacy, medical app, education app, free android app, pharmacy apk, pharmacy learning, medicine learning, pharmD books, pharma education, medicine ebooks">
+    <meta name="description" content="The PharmD App is a free educational e-learning platform and Android web application developed by pharm_qabiliya.">
+    <meta name="keywords" content="PharmD App, web app, PharmD application, pharmacy, parapharmacy, medical app, education, free android app, pharmacy apk, pharmacy learning, medicine learning, pharmD books, pharma edu, medicine ebooks">
 
     <meta name="author" content="Ji">
 
@@ -33,13 +33,13 @@
 	<meta property="og:title" content="PharmD App - Free eLearning"/>
 	<meta property="og:image" content="https://pharmqabiliya.github.io/img/favicon/logo2.jpg"/>
 	<meta property="og:url" content="https://pharmqabiliya.github.io/web-app.html"/>
-	<meta property="og:description" content="eLearning platform of pharm_qabiliya, an android free education application in english for everyone."/>
+	<meta property="og:description" content="The PharmD App is a free educational e-learning platform and Android web application developed by pharm_qabiliya."/>
         <meta property="og:type" content="website" />
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:title" content="PharmD App - Free eLearning" />
 	<meta name="twitter:image" content="https://pharmqabiliya.github.io/img/favicon/logo2.jpg" />
 	<meta name="twitter:site" content="https://pharmqabiliya.github.io/web-app.html" />
-	<meta name="twitter:description" content="eLearning platform of pharm_qabiliya, an android free education application in english for everyone." />
+	<meta name="twitter:description" content="The PharmD App is a free educational e-learning platform and Android web application developed by pharm_qabiliya." />
 
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, nocache" />
     <meta name="AdsBot-Google" content="noindex, nofollow, noarchive, nosnippet, noimageindex, nocache" />
@@ -82,9 +82,9 @@ html {
    <a href="#" onclick="w3_close()" class="w3-bar-item w3-button"><small>Home</small></a>
   <a href="#books" onclick="w3_close()" class="w3-bar-item w3-button"><small>Books</small></a>
   <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button"><small>About us</small></a>
-  <a href="https://wa.me/?text=https://pharmqabiliya.github.io/app.html" target="_blank" onclick="w3_close()" class="w3-bar-item w3-button"><small>Share <i class="fa fa-share-alt"></i></small></a>
+  <a id="share-btn1" title="Share" onclick="w3_close()" class="w3-bar-item w3-button"><small>Share <i class="fa fa-share-alt"></i></small></a>
   <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button"><small>Contact</small></a>
-  <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button"><img src="./img/favicon/logo3.png" alt="log" width="32" height="32"></a>
+  <a href="#" onclick="w3_close()" class="w3-bar-item w3-button"><img src="./img/favicon/logo3.png" alt="log" width="32" height="32"></a>
 </nav>
 
 
@@ -307,7 +307,7 @@ html {
       <p>PharmD App <br /> pharmacieqabiliyamartil(at)gmail(dot)com  <br /> 
 <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"> pharmqabiliya.github.io/app </a> <br />
 <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a> &nbsp; 
-<a href="https://wa.me/?text=https://pharmqabiliya.github.io/app.html" target="_blank"><i class="fa fa-share-alt"></i></a> <br /> <br /> <br /> 
+<a id="share-btn" title="Share"><i class="fa fa-share-alt"></i></a> <br /> <br /> <br /> 
 	      
 <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom"><small><a href="legal.html" rel="external nofollow noopener noreferrer" target="_blank">Cookies</a></small></span> &nbsp &nbsp
       
@@ -389,7 +389,61 @@ function topFunction() {
 }
 </script>
 
+<script>
+        
+const shareData = {
+  title: "PharmD App Free e-Learning",
+  text: "PharmD App Free e-Learning",
+   url: "https://pharmqabiliya.github.io/app.html",
+};
 
+const shareBtn = document.getElementById("share-btn");
+
+shareBtn.addEventListener("click", async () => {
+
+  if (navigator.share) {
+
+    try {
+      await navigator.share(shareData);
+      console.log("Data shared successfully");
+    } catch (err) {
+
+      console.error("Error while sharing:", err);
+    }
+  } else {
+
+    console.log("Web Share API not supported");
+  }
+});
+    </script>
+
+<script>
+        
+const shareData1 = {
+  title: "PharmD App Free e-Learning",
+  text: "PharmD App Free e-Learning",
+   url: "https://pharmqabiliya.github.io/app.html",
+};
+
+const shareBtn1 = document.getElementById("share-btn1");
+
+shareBtn1.addEventListener("click", async () => {
+
+  if (navigator.share) {
+
+    try {
+      await navigator.share(shareData1);
+      console.log("Data shared successfully");
+    } catch (err) {
+
+      console.error("Error while sharing:", err);
+    }
+  } else {
+
+    console.log("Web Share API not supported");
+  }
+});
+    </script>
 
 
 

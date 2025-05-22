@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <title>Pharmacie Qabiliya - Martil MA</title>
     <meta name="description" content="Pharmacie Qabiliya se trouve à Martil MA, fondée par Dr Yassin, docteur en pharmacie, diplômé de l'université de Grenade, Espagne.">
-    <meta name="keywords" content="pharmacie maroc, pharmacie martil, pharmacie en ligne, espace parapharmacie, ordonnances, médicaments">
+    <meta name="keywords" content="pharmacie maroc, pharmacie martil, pharmacie en ligne, produits de beauté, espace parapharmacie, ordonnances, médicaments">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
 
@@ -87,7 +87,7 @@ html {
         </div>
         <div class="humberger__menu__cart">
             <ul>
-                <li> <i class="fa fa-glo"></i>  </li>
+                <li> <i onclick="myFunction()" title="Light/Dark Mode" class="fa fa-toggle-on" style="font-size:120%"></i></li>
                 <li> <i  class="fa fa-glob"></i>  </li>
             </ul>
             <div class="header__cart__price">    </div>
@@ -122,7 +122,8 @@ html {
             <a href="https://wa.me/212634876190" target="_blank"><i class="fa fa-whatsapp"></i></a>
             <a href="https://m.me/pharmqabiliya" target="_blank"><i class="fa fa-comment-o"></i></a>
             <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a>
-                            <a href="https://wa.me/?text=https://pharmqabiliya.github.io/fr.html" target="_blank"><i class="fa fa-share-alt"></i></a>
+            <a  onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
+            <a id="share-btn" title="Share" ><i class="fa fa-share-alt"></i></a>
                             <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-android"></i></a>
 		<a href="https://maps.app.goo.gl/JTWxGczCxyYJhpKt9" target="_blank"><i class="fa fa-map-marker"></i></a>
         </div>
@@ -155,7 +156,8 @@ html {
                                 <a href="https://wa.me/212634876190" target="_blank"><i class="fa fa-whatsapp"></i></a>
                                 <a href="https://m.me/pharmqabiliya" target="_blank"><i class="fa fa-comment-o"></i></a>
                                 <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a>
-                            <a href="https://wa.me/?text=https://pharmqabiliya.github.io/fr.html" target="_blank"><i class="fa fa-share-alt"></i></a>
+                            <a  onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
+                            <a id="share-btn2"  title="Share"><i class="fa fa-share-alt"></i></a>
                             <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-android"></i></a>
 				    <a href="https://maps.app.goo.gl/JTWxGczCxyYJhpKt9" target="_blank"><i class="fa fa-map-marker"></i></a>
                             </div>
@@ -195,11 +197,10 @@ html {
                     </nav>
                 </div>
                 <div class="col-lg-3">
-                    <div class="header__cart">
+                    <div class="header__cart" style="float:right; font-size:120%">
                         <ul>
-                            <li><i class="fa fa-glo"></i>   </li>
-                            <li><i class="fa fa-glob"></i>   </li>
-                            
+                            <li><i onclick="myFunction()" title="Light/Dark Mode" class="fa fa-toggle-on"></i></li>
+                                                        
                         </ul>
                         <div class="header__cart__price">     </div>
                     </div>
@@ -864,6 +865,7 @@ Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmaci
                             <ul>
                                 <li><i class="fa fa-calendar-o"></i> Feb 05,2025</li>
                                 <li><i class="fa fa-comment-o"></i> 0</li>
+				<li><i class="fa fa-user-o"></i> Salua</li>
                             </ul>
                             <h5><a href="5-ways-to-create-healthy-habits.html">Comment créer des habitudes saines</a></h5>
                             <p>Adopter un mode de vie sain présente de nombreux avantages. Qu'il s'agisse de prévenir les problèmes de santé et de vivre plus longtemps, de réduire le stress et d'avoir une mentalité plus heureuse.</p>
@@ -879,6 +881,7 @@ Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmaci
                             <ul>
                                 <li><i class="fa fa-calendar-o"></i> Feb 10,2025</li>
                                 <li><i class="fa fa-comment-o"></i> 0</li>
+				<li><i class="fa fa-user-o"></i> Admin</li>
                             </ul>
                             <h5><a href="13-essential-vitamins.html">13 vitamines essentielles</a></h5>
                             <p>Les vitamines sont des éléments nutritifs essentiels dont votre corps a besoin pour fonctionner. Il existe un certain nombre de vitamines dont vous avez besoin pour rester en bonne santé. </p>
@@ -894,6 +897,7 @@ Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmaci
                             <ul>
                                 <li><i class="fa fa-calendar-o"></i> Feb 20,2025</li>
                                 <li><i class="fa fa-comment-o"></i> 0</li>
+				<li><i class="fa fa-user-o"></i> Admin</li>
                             </ul>
                             <h5><a href="an-interview-with-a-pharmacist.html">Entretien avec un pharmacien</a></h5>
                             <p>Découvrez les contributions essentielles des pharmaciens au système de santé à travers cette interview captivante avec Yassin. </p>
@@ -1032,7 +1036,8 @@ Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmaci
                             <a href="https://instagram.com/pharm_qabiliya" target="_blank"><i class="fa fa-instagram"></i></a>
                             <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a>
                             <a href="feed.xml" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-rss"></i></a>
-                            <a href="https://wa.me/?text=https://pharmqabiliya.github.io/fr.html" target="_blank"><i class="fa fa-share-alt"></i></a>
+                            <a  onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
+                            <a id="share-btn1" title="Share"><i class="fa fa-share-alt"></i></a>
                             <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-android"></i></a>
 				<a href="https://maps.app.goo.gl/JTWxGczCxyYJhpKt9" target="_blank"><i class="fa fa-map-marker"></i></a>
                         </div>
@@ -1216,6 +1221,107 @@ function aud_play_pause() {
 }
 </script>
 
+<script>
+        
+const shareData = {
+  title: "Pharmacie Qabiliya",
+  text: "Pharmacie Qabiliya",
+   url: "https://pharmqabiliya.github.io/fr.html",
+};
+
+const shareBtn = document.getElementById("share-btn");
+
+shareBtn.addEventListener("click", async () => {
+
+  if (navigator.share) {
+
+    try {
+      await navigator.share(shareData);
+      console.log("Data shared successfully");
+    } catch (err) {
+
+      console.error("Error while sharing:", err);
+    }
+  } else {
+
+    console.log("Web Share API not supported");
+  }
+});
+    </script>
+
+<script>
+        
+const shareData1 = {
+  title: "Pharmacie Qabiliya",
+  text: "Pharmacie Qabiliya",
+   url: "https://pharmqabiliya.github.io/fr.html",
+};
+
+const shareBtn1 = document.getElementById("share-btn1");
+
+shareBtn1.addEventListener("click", async () => {
+
+  if (navigator.share) {
+
+    try {
+      await navigator.share(shareData1);
+      console.log("Data shared successfully");
+    } catch (err) {
+
+      console.error("Error while sharing:", err);
+    }
+  } else {
+
+    console.log("Web Share API not supported");
+  }
+});
+    </script>
+
+<script>
+        
+const shareData2 = {
+  title: "Pharmacie Qabiliya",
+  text: "Pharmacie Qabiliya",
+   url: "https://pharmqabiliya.github.io/fr.html",
+};
+
+const shareBtn2 = document.getElementById("share-btn2");
+
+shareBtn2.addEventListener("click", async () => {
+
+  if (navigator.share) {
+
+    try {
+      await navigator.share(shareData2);
+      console.log("Data shared successfully");
+    } catch (err) {
+
+      console.error("Error while sharing:", err);
+    }
+  } else {
+
+    console.log("Web Share API not supported");
+  }
+});
+    </script>
+
+
+<script>
+
+function myFunction() {
+   var element = document.body; 
+   element.classList.toggle("dark-mode");
+}
+
+</script>
+
+<style>
+.dark-mode {
+  background-color: #3A4743;
+    color: gray;
+opacity: 55%;
+}
+</style>
 
 </body>
 

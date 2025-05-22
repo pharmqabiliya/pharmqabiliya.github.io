@@ -164,7 +164,7 @@ html {
                                 <a href="https://m.me/pharmqabiliya" target="_blank"><i class="fa fa-comment-o"></i></a>
                                 <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a>
                                 <a onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
-                                <a id="share-btn" title="Share"><i class="fa fa-share-alt"></i></a>
+                                <a id="share-btn1" title="Share"><i class="fa fa-share-alt"></i></a>
                             <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-android"></i></a>
 				    <a href="https://maps.app.goo.gl/JTWxGczCxyYJhpKt9" target="_blank"><i class="fa fa-map-marker"></i></a>
                             </div>
@@ -204,7 +204,7 @@ html {
                     </nav>
                 </div>
                 <div class="col-lg-3">
-                    <div class="header__cart">
+                    <div class="header__cart" style="float:right;">
                         <ul>
                             <li><i class="fa fa-glo"></i>   </li>
                             <li><i  onclick="myFunction()" class="fa fa-toggle-on" title="Light/Dark Mode"></i></li>
@@ -1040,7 +1040,7 @@ html {
                             <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a>
                             <a href="feed.xml" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-rss"></i></a>
 			    <a  onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
-                            <a id="share-btn" title="Share"><i class="fa fa-share-alt" ></i></a>
+                            <a id="share-btn2" title="Share"><i class="fa fa-share-alt" ></i></a>
                             <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-android"></i></a>
 			    <a href="https://maps.app.goo.gl/JTWxGczCxyYJhpKt9" target="_blank"><i class="fa fa-map-marker"></i></a>
                         </div>
@@ -1238,6 +1238,62 @@ shareBtn.addEventListener("click", async () => {
   }
 });
 
+    </script>
+
+<script>
+        
+const shareData1 = {
+  title: "Pharmacy Qabiliya",
+  text: "Pharmacy Qabiliya",
+   url: "https://pharmqabiliya.github.io/",
+};
+
+const shareBtn1 = document.getElementById("share-btn1");
+
+shareBtn1.addEventListener("click", async () => {
+
+  if (navigator.share) {
+
+    try {
+      await navigator.share(shareData1);
+      console.log("Data shared successfully");
+    } catch (err) {
+
+      console.error("Error while sharing:", err);
+    }
+  } else {
+
+    console.log("Web Share API not supported");
+  }
+});
+    </script>
+
+<script>
+        
+const shareData2 = {
+  title: "Pharmacy Qabiliya",
+  text: "Pharmacy Qabiliya",
+   url: "https://pharmqabiliya.github.io/",
+};
+
+const shareBtn2 = document.getElementById("share-btn2");
+
+shareBtn2.addEventListener("click", async () => {
+
+  if (navigator.share) {
+
+    try {
+      await navigator.share(shareData2);
+      console.log("Data shared successfully");
+    } catch (err) {
+
+      console.error("Error while sharing:", err);
+    }
+  } else {
+
+    console.log("Web Share API not supported");
+  }
+});
     </script>
 
 <script>

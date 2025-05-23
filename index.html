@@ -9,6 +9,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
 
+    <meta name="color-scheme" content="dark light">
+
     <meta name="author" content="Ji">
 
 
@@ -125,14 +127,10 @@ html {
         </nav>
         <div id="mobile-menu-wrap"></div>
         <div class="header__top__right__social">
-            <a href="tel:+212539683884" target="_blank"><i class="fa fa-phone"></i></a>
-            <a href="https://wa.me/212634876190" target="_blank"><i class="fa fa-whatsapp"></i></a>
-            <a href="https://m.me/pharmqabiliya" target="_blank"><i class="fa fa-comment-o"></i></a>
-            <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a>
+           
             <a  onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
             <a id="share-btn"  title="Share"> <i class="fa fa-share-alt" id="share-btn"></i>
-            <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-android"></i></a>
-		<a href="https://maps.app.goo.gl/JTWxGczCxyYJhpKt9" target="_blank"><i class="fa fa-map-marker"></i></a>
+           
         </div>
         <div class="humberger__menu__contact">
             <ul>
@@ -159,14 +157,10 @@ html {
                     <div class="col-lg-6 col-md-6">
                         <div class="header__top__right">
                             <div class="header__top__right__social">
-                                <a href="tel:+212539683884" target="_blank"><i class="fa fa-phone"></i></a>
-                                <a href="https://wa.me/212634876190" target="_blank"><i class="fa fa-whatsapp"></i></a>
-                                <a href="https://m.me/pharmqabiliya" target="_blank"><i class="fa fa-comment-o"></i></a>
-                                <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a>
+                               
                                 <a onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
                                 <a id="share-btn1" title="Share"><i class="fa fa-share-alt"></i></a>
-                            <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-android"></i></a>
-				    <a href="https://maps.app.goo.gl/JTWxGczCxyYJhpKt9" target="_blank"><i class="fa fa-map-marker"></i></a>
+                           
                             </div>
                             <div class="header__top__right__language">
                                 <img src="  " alt="">
@@ -206,13 +200,12 @@ html {
                 <div class="col-lg-3">
                     <div class="header__cart" style="float:right; font-size:120%">
                         <ul>
-                            <li><i class="fa fa-glo"></i>   </li>
+                            <li><i class="fa fa-glo"></i></li>
                             <li><i onclick="myFunction()" title="Light/Dark Mode" class="fa fa-toggle-on"></i></li>
                             
 
-
                         </ul>
-                        <div class="header__cart__price">      </div>
+                        <div class="header__cart__price"> </div>
                     </div>
                 </div>
             </div>
@@ -805,11 +798,14 @@ html {
 <button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf051; </button> 
  </p>
 
-<p style="display:none;" id="text">Pharmacy Qabiliya is a registered pharmacy founded in 2023 in Martil, Morocco, by Dr Yassine El Jebari, a doctor of pharmacy from the University of Granada, Spain. 
+<p style="display:none;" id="text">
+	Pharmacy Qabiliya is a registered pharmacy founded in 2023 in Martil, Morocco, by Dr Yassine El Jebari, a doctor of pharmacy from the University of Granada, Spain. 
 	Our patients and clients are our top priority. We provide high-quality healthcare products and services, including blood pressure and diabetes testing for chronic conditions, as well as cholesterol and heart checks. 
 	You can purchase all your prescriptions, medications and favourite parapharmacie and beauty products at our store in Martil.  </p >
 
-                <p > Pharmacy Qabiliya is a registered pharmacy founded in 2023 in Martil by Dr Yassine El Jebari, a doctor of pharmacy from the University of Granada, Spain. <br /><br />Our patients and clients are our top priority. We provide high-quality healthcare products and services, including blood pressure and diabetes testing for chronic conditions, as well as cholesterol and heart checks. <br /><br />You can purchase all your prescriptions, medications and favourite parapharmacie and beauty products at our store in Martil. </p>
+      <p > Pharmacy Qabiliya is a registered pharmacy founded in 2023 in Martil by Dr Yassine El Jebari, a doctor of pharmacy from the University of Granada, Spain. <br /><br />
+	Our patients and clients are our top priority. We provide high-quality healthcare products and services, including blood pressure and diabetes testing for chronic conditions, as well as cholesterol and heart checks. <br /><br />
+You can purchase all your prescriptions, medications and favourite parapharmacie and beauty products at our store in Martil. </p>
               </div>
              <div class="blog__details__content">
                         <div class="row">
@@ -1306,11 +1302,26 @@ function myFunction() {
 </script>
 
 <style>
-.dark-mode {
-  background-color: #3A4743;
+.dark-mode { 
+  background-color: black;
     color: gray;
-opacity: 55%;
-}
+    opacity: 80%;
+    h1, h2, h3, h4, h5, h6, p, a, div, input, span {color: gray; }
+   color: rgb(128, 128, 128) !important;
+   -webkit-text-fill-color: rgb(128, 128, 128) !important;
+} 
+
+ @media (prefers-color-scheme: dark) {
+      body {
+        background-color: black;
+    color: gray;
+   opacity: 80%;
+   h1, h2, h3, h4, h5, h6, p, a {color: gray; }
+   color: rgb(128, 128, 128) !important;
+  -webkit-text-fill-color: rgb(128, 128, 128) !important;
+    
+    }
+ }
 </style>
 
 </body>

@@ -15,12 +15,12 @@
     <meta name="author" content="Ji">
 
 <!-- Favicon -->
-<link rel="icon" href="./img/favicon/favicon.ico">
+<link rel="icon" type="image/x-icon" href="./img/favicon/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon/favicon-16x16.png">
 <link rel="manifest" href="./img/favicon/site.webmanifest">
-<link rel="shortcut icon" href="./img/favicon/favicon.ico">
+<link rel="shortcut icon" type="image/x-icon" href="./img/favicon/favicon.ico">
 <meta name="msapplication-config" content="./img/favicon/browserconfig.xml">
 
        <!-- Open Graph and Twitter Card data -->
@@ -96,7 +96,7 @@ html {
         </div>
         <div class="humberger__menu__cart">
             <ul>
-                <li><i onclick="myFunction()" title="Light/Dark Mode" class="fa fa-moon-o" ></i></li>
+                <li><a href="#"><i onclick="myFunction()" title="Light/Dark Mode" class="fa fa-moon-o" ></i></a></li>
                 <li><i  class="fa fa-glob "></i> </li>
             </ul>
             <div class="header__cart__price">     </div>
@@ -127,9 +127,9 @@ html {
         </nav>
         <div id="mobile-menu-wrap"></div>
         <div class="header__top__right__social">
-            
-            <a  onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
-            <a id="share-btn" title="Share" ><i class="fa fa-share-alt"></i></a>
+            <a href="#" onclick="window.print()" title="Save as pdf" ><i class="fa fa-bookmark-o" ></i></a>
+            <a href="#" onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
+            <a href="#" id="share-btn" title="Share" ><i class="fa fa-share-alt"></i></a>
                            
         </div>
         <div class="humberger__menu__contact">
@@ -157,9 +157,10 @@ html {
                     <div class="col-lg-6 col-md-6">
                         <div class="header__top__right">
                             <div class="header__top__right__social">
-                             <a  onclick="myFunction()" title="Light/Dark Mode"><i class="fa fa-moon-o" ></i></a> 
-                            <a  onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
-                            <a id="share-btn2"  title="Share"><i class="fa fa-share-alt"></i></a>
+                             <a href="#" onclick="myFunction()" title="Light/Dark Mode"><i class="fa fa-moon-o" ></i></a> 
+			    <a href="#" onclick="window.print()" title="Save as pdf" ><i class="fa fa-bookmark-o" ></i></a>
+                            <a href="#" onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
+                            <a href="#" id="share-btn2"  title="Share"><i class="fa fa-share-alt"></i></a>
                            
                             </div>
                             <div class="header__top__right__language">
@@ -226,17 +227,17 @@ html {
                             <span>All categories</span>
                         </div>
                         <ul>
-                            <li><a href="index.html#products-section2">Medicine Cabinet</a></li>
-                            <li><a href="index.html#products-section">Baby & Child Care</a></li>
-                            <li><a href="index.html#products-section2">Test kits</a></li>
-                            <li><a href="index.html#products-section">Natural Products</a></li>
-                            <li><a href="index.html#products-section">Men's health</a></li>
-                            <li><a href="index.html#products-section">Women's health</a></li>
-                            <li><a href="index.html#products-section">Parapharmacie</a></li>
-                            <li><a href="index.html#products-section3">Diet & Nutrition</a></li>
-                            <li><a href="index.html#products-section">Cosmetics</a></li>
-                            <li><a href="index.html#products-section">Skincare & Anti-Aging</a></li>
-                            <li><a href="index.html#products-section">A-Z brands</a></li>
+                            <li><a href="index.html">Medicine Cabinet</a></li>
+                            <li><a href="index.html">Baby & Child Care</a></li>
+                            <li><a href="index.html">Test kits</a></li>
+                            <li><a href="index.html">Natural Products</a></li>
+                            <li><a href="index.html">Men's health</a></li>
+                            <li><a href="index.html">Women's health</a></li>
+                            <li><a href="index.html">Parapharmacie</a></li>
+                            <li><a href="index.html">Diet & Nutrition</a></li>
+                            <li><a href="index.html">Cosmetics</a></li>
+                            <li><a href="index.html">Skincare & Anti-Aging</a></li>
+                            <li><a href="index.html">A-Z brands</a></li>
                         </ul>
                     </div>
                 </div>
@@ -276,7 +277,7 @@ html {
                     <div class="blog__details__hero__text">
                         <h2>How to create healthy habits</h2>
                         <ul>
-                            <li ><a href="https://salua3.github.io/plant-based-recipes.html" rel="external nofollow noopener noreferrer" target="_blank" style="color: white;" ><u>Sally</u></a></li >
+                            <li ><a href="https://salua3.github.io/plant-based-recipes.html" rel="external nofollow noopener noreferrer" target="_blank" title="Salua" style="color: white;" ><u>Sally</u></a></li >
                             <li>February 05, 2025</li>
                             <li>0 Comments</li>
                         </ul>
@@ -360,11 +361,11 @@ html {
                         <h3>How to create healthy habits</h3> <br />
                         <img src="img/blog/details/details-pic2.jpg" alt="healthy" style=" filter: drop-shadow(8px 8px 10px gray);"> <br /> <br />
 
-<center> <p style="font-size:80%;"> 
-<button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp; &nbsp; &nbsp;
-<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp; &nbsp;
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="font-size:0%; border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp; &nbsp;
-<button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style="font-size:0%; border:none; background:transparent; color:transparent;"> &#xf051; </button>
+<center> <p "> 
+<button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="height: 5px; padding: 5px 5px; border:none; background:transparent; color:lightgray;"> &#xf01d; </button> &nbsp; 
+<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="height: 5px; padding: 5px 5px; border:none; background:transparent; color:lightgray;"> &#xf28c; </button> &nbsp; 
+<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="font-size:0%; height: 5px; padding: 5px 5px; border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp;
+<button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style="font-size:0%; height: 5px; padding: 5px 5px; border:none; background:transparent; color:transparent;"> &#xf051; </button>
 </p> </center>
 
 <p style="display:none;" id="text"> 
@@ -443,7 +444,7 @@ The key to healthy eating is consuming a variety of different foods that ensure 
                             <div class="col-lg-6">
                                 <div class="blog__details__author">
                                     <div class="blog__details__author__pic">
-                                        <img src="img/blog/details/details-author.jpg" alt="Yassin, founder">
+                                        <img src="img/blog/details/details-author.jpg" alt="Yassin, founder" title="Yassin">
                                     </div>
                                     <div class="blog__details__author__text">
                                         <h6>Dr Yassine El Jebari</h6>
@@ -588,8 +589,8 @@ The key to healthy eating is consuming a variety of different foods that ensure 
                             <a href="https://instagram.com/pharm_qabiliya" target="_blank"><i class="fa fa-instagram"></i></a>
                             <a href="mailto:pharmacieqabiliyamartil@gmail.com" target="_blank"><i class="fa fa-envelope-o"></i></a>
                             <a href="feed.xml" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-rss"></i></a>
-                            <a  onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
-                            <a id="share-btn1" title="Share"><i class="fa fa-share-alt"></i></a>
+                            <a  onclick="window.print()" ><i class="fa fa-print" ></i></a>
+                            <a id="share-btn1" ><i class="fa fa-share-alt"></i></a>
                             <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank"><i class="fa fa-android"></i></a>
 				<a href="https://maps.app.goo.gl/JTWxGczCxyYJhpKt9" target="_blank"><i class="fa fa-map-marker"></i></a>
                         </div>

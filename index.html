@@ -16,12 +16,12 @@
 
 
     <!-- Favicon -->
-<link rel="icon" href="./img/favicon/favicon.ico">
+<link rel="icon" type="image/x-icon" href="./img/favicon/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon/favicon-16x16.png">
 <link rel="manifest" href="./img/favicon/site.webmanifest">
-<link rel="shortcut icon" href="./img/favicon/favicon.ico">
+<link rel="shortcut icon" type="image/x-icon" href="./img/favicon/favicon.ico">
 <meta name="msapplication-config" content="./img/favicon/browserconfig.xml">
 
 
@@ -97,7 +97,7 @@ html {
         </div>
         <div class="humberger__menu__cart">
             <ul>
-                <li> <i onclick="myFunction()" title="Light/Dark Mode" class="fa fa-moon-o"></i></li> 
+                <li> <a href="#"><i onclick="myFunction()" title="Light/Dark Mode" class="fa fa-moon-o"></i></a></li> 
                 <li> <i class="fa fa-glob"></i> </li>
             </ul>
             <div class="header__cart__price">     </div>
@@ -129,9 +129,9 @@ html {
         </nav>
         <div id="mobile-menu-wrap"></div>
         <div class="header__top__right__social">
-           
-            <a  onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
-            <a id="share-btn"  title="Share"> <i class="fa fa-share-alt" ></i></a>
+           <a href="assets/pharmq-doc.pdf" title="Save as pdf" target="_blank" download><i class="fa fa-bookmark-o" ></i></a>
+            <a href="#" onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
+            <a href="#" id="share-btn"  title="Share"> <i class="fa fa-share-alt" ></i></a>
            
         </div>
         <div class="humberger__menu__contact">
@@ -159,9 +159,10 @@ html {
                     <div class="col-lg-6 col-md-6">
                         <div class="header__top__right">
                             <div class="header__top__right__social">
-                               <a onclick="myFunction()" title="Light/Dark Mode"><i class="fa fa-moon-o" ></i></a>
-                                <a onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
-                                <a id="share-btn1" title="Share"><i class="fa fa-share-alt"></i></a>
+                               <a href="#" onclick="myFunction()" title="Light/Dark Mode"><i class="fa fa-moon-o" ></i></a>
+				<a href="assets/pharmq-doc.pdf" title="Save as pdf" target="_blank" download><i class="fa fa-bookmark-o" ></i></a>
+                                <a href="#" onclick="window.print()" title="Print"><i class="fa fa-print" ></i></a>
+                                <a href="#" id="share-btn1" title="Share"><i class="fa fa-share-alt"></i></a>
                            
                             </div>
                             <div class="header__top__right__language">
@@ -783,7 +784,7 @@ html {
           <div class="col-md-5 ml-auto mb-5 order-md-2" data-aos="fade">
             <div style="position: relative; text-align: center;">
             <img src="img/blog/details/details-pic4.jpg" alt="pharmacy qabiliya martil" class="img-fluid rounded" style=" filter: drop-shadow(8px 8px 10px gray);"> 
-<p style="position: absolute;  top: 50%;  left: 50%;  transform: translate(-50%, -50%);   text-align: center;  font-size: 58px;  color:white; text-shadow:2px 2px 4px #000000;" class="fa"><a href="#gallery-1" style="color:white; " > &#xf04b; </a></p>
+<p style="position: absolute;  top: 50%;  left: 50%;  transform: translate(-50%, -50%);   text-align: center;  font-size: 58px;  color:white; text-shadow:2px 2px 4px #000000;" class="fa"><a href="#gallery-1" style="color:white;" title="View gallery" > &#xf04b; </a></p>
           </div> </div>
 <div style="display:none">
 <a href="img/blog/details/details-pic7.jpg" data-fancybox="gallery" data-caption="Pharmacy Qabiliya" title="Pharmacy Qabiliya">1,</a>
@@ -814,7 +815,7 @@ You can purchase all your prescriptions, medications and favourite parapharmacie
                             <div class="col-lg-6">
                                 <div class="blog__details__author">
                                     <div class="blog__details__author__pic">
-                                        <img src="img/blog/details/details-author.jpg" alt="Yassin, Founder">
+                                        <img src="img/blog/details/details-author.jpg" alt="Yassin, Founder" title="Yassin">
                                     </div>
                                     <div align="left"> <div class="blog__details__author__text">
                                         <h6>Dr Yassine El Jebari</h6>

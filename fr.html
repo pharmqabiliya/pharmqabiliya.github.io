@@ -112,7 +112,7 @@ html {
         </div>
         <nav class="humberger__menu__nav mobile-menu" >
             <ul>
-                <li class="active"><a href="#">Home</a></li>
+                <li class="active"><a href="#" translate="no" >Home</a></li>
 		<li><a href="#">Shop</a></li>
                 <li><a href="#products-section">Produits</a></li>
                 <li><a href="#about-section">À Propos</a></li>
@@ -185,7 +185,7 @@ html {
                 <div class="col-lg-6">
                     <nav class="header__menu" >
                         <ul>
-                            <li class="active"><a href="#">Home</a></li>
+                            <li class="active"><a href="#" translate="no">Home</a></li>
                             <li><a href="#products-section">Produits</a></li>
                             <li><a href="#about-section">À Propos</a></li>
                             <li><a href="#blog-section">Blog</a></li>
@@ -787,9 +787,7 @@ html {
 
  <p style="font-size:0%;">  
 <button onclick="textToSpeech()" id="speakBtn" title="Play" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04b; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp;
-<button onclick="resume()"  id="resumeBtn" title="Reprise" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf051; </button>
+<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:transparent;"> &#xf04c; </button> 
  </p>
 <p style="display:none;" id="text" > 
 Pharmacie Qabiliya est une pharmacie agréée fondée en 2023 à Martil par Dr Yassine El Jebari, docteur en pharmacie diplômé de l'Université de Grenade, Espagne. 
@@ -980,7 +978,7 @@ Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmaci
                         <button type="submit" class="site-btn">ENVOYER</button>
                     </div>
                 </div>
-            </form>
+            </form> <br /><p style="float:right; color:lightgray;" ><i>Dernière modification: 20 février 2025 </i></p>
         </div>
     </div>
     <!-- Contact Form End -->
@@ -1001,7 +999,7 @@ Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmaci
                 </div>
                 <div class="col-lg-4 col-md-6 col-sm-6 offset-lg-1">
                     <div class="footer__widget">
-                        <br /><h6>Links </h6>
+                        <br /><h6 translate="no">Links </h6>
                         <ul>
                             <li><a href="#about-section">À Propos</a></li>
                            <li><a href="#blog-section">Blog</a></li>
@@ -1041,6 +1039,9 @@ Vous pouvez acheter tous vos médicaments, ordonnances, produits de parapharmaci
                     </div>
                 </div>
             </div>
+<br />  
+<div id="google_translate_element" style="float:right;" ></div> <br /> <br />
+			
             <div class="row">
                 <div class="col-lg-12">
                     <div class="footer__copyright">
@@ -1189,21 +1190,11 @@ function stop()
     speechSynthesis.cancel();
 }
 
-function pause()
-{
-    speechSynthesis.pause();
-}
 
-
-function resume()
-{
-    speechSynthesis.resume();
-}
 
 speakBtn.addEventListener('click', textToSpeech);
 cancelBtn.addEventListener('click', stop);
-pauseBtn.addEventListener('click', pause);
-resumeBtn.addEventListener('click', resume);
+
 
 </script>
 
@@ -1334,6 +1325,44 @@ function myFunction() {
     }
  }
 </style>
+
+
+<script type="text/javascript">
+
+function googleTranslateElementInit() {
+
+ new google.translate.TranslateElement({pageLanguage: 'fr', }, 'google_translate_element');
+
+        }
+
+</script>
+
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>
+iframe.skiptranslate {
+    visibility: hidden !important;
+}
+
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+body {
+    top: 0px !important;
+}
+.goog-te-gadget img {
+      display: none;
+    }
+
+   
+    .goog-te-combo {
+      background: transparent;
+      padding: 1px;
+      border-radius: 0px;
+     border-color: lightgray;
+     color: gray;
+    }
+</style>
+	
 
 </body>
 

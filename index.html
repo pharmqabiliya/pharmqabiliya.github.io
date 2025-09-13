@@ -118,7 +118,7 @@ html {
         </div>
         <nav class="humberger__menu__nav mobile-menu" >
             <ul>
-                <li class="active"><a href="#">Home</a></li>
+                <li class="active"><a href="#" translate="no">Home</a></li>
 		<li><a href="#">Shop</a></li>
                 <li><a href="#products-section">Products</a></li>
                 <li><a href="#about-section">About us</a></li>
@@ -192,7 +192,7 @@ html {
                 <div class="col-lg-6">
                     <nav class="header__menu" >
                         <ul>
-                            <li class="active"><a href="#">Home</a></li>
+                            <li class="active"><a href="#" translate="no">Home</a></li>
                             <li><a href="#products-section">Products</a></li>
                             <li><a href="#about-section">About us</a></li>
                             <li><a href="#blog-section">Blog</a></li>
@@ -796,9 +796,7 @@ html {
               <div class="blog__details__text"> 
 <p style="font-size:80%;">  
 <button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04b; </button> &nbsp; &nbsp; &nbsp; &nbsp;
-<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp; &nbsp;
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="font-size:0%; border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; &nbsp; &nbsp; &nbsp;
-<button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style="font-size:0%; border:none; background:transparent; color:transparent;"> &#xf051; </button> 
+<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="border:none; background:transparent; color:lightgray;"> &#xf04c; </button> 
  </p>
 
 <p style="display:none;" id="text">
@@ -1005,7 +1003,7 @@ You can purchase all your prescriptions, medications and favourite parapharmacie
                 </div>
                 <div class="col-lg-4 col-md-6 col-sm-6 offset-lg-1">
                     <div class="footer__widget">
-                        <br /><h6>Links </h6>
+                        <br /><h6 translate="no">Links </h6>
                         <ul>
 
                             <li><a href="#about-section">About Us</a></li>
@@ -1046,6 +1044,9 @@ You can purchase all your prescriptions, medications and favourite parapharmacie
                     </div>
                 </div>
             </div>
+<br />  
+<div id="google_translate_element" style="float:right;" ></div> <br /> <br />
+			
             <div class="row">
                 <div class="col-lg-12">
                     <div class="footer__copyright">
@@ -1188,15 +1189,6 @@ function textToSpeech()
     speechSynthesis.speak(speech);
 }
 
-function pause()
-{
-    speechSynthesis.pause();
-}
-
-function resume()
-{
-    speechSynthesis.resume();
-}
 
 function stop()
 {
@@ -1205,8 +1197,7 @@ function stop()
 
 speakBtn.addEventListener('click', textToSpeech);
 cancelBtn.addEventListener('click', stop);
-pauseBtn.addEventListener('click', pause);
-resumeBtn.addEventListener('click', resume);
+
 
 </script>
 
@@ -1326,6 +1317,45 @@ function myFunction() {
     }
  }
 </style>
+
+
+<script type="text/javascript">
+
+function googleTranslateElementInit() {
+
+ new google.translate.TranslateElement({pageLanguage: 'en', }, 'google_translate_element');
+
+        }
+
+</script>
+
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>
+iframe.skiptranslate {
+    visibility: hidden !important;
+}
+
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+body {
+    top: 0px !important;
+}
+.goog-te-gadget img {
+      display: none;
+    }
+
+   
+    .goog-te-combo {
+      background: transparent;
+      padding: 1px;
+      border-radius: 0px;
+     border-color: lightgray;
+     color: gray;
+    }
+</style>
+
+	
 
 </body>
 

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <title>An interview with a pharmacist | Pharmacy Qabiliya </title>
-    <meta name="description" content="Explore the essential contributions of pharmacists to the health-system through this engaging interview with Yassin. Blog.">
+    <meta name="description" content="Explore the essential contributions of pharmacists to the health-system through this engaging interview with Yassin. ">
     <meta name="keywords" content="pharmacy morocco, pharmacy martil, pharmacist, interview, doctor, online pharmacy, para martil, drugstore, healthcare, skincare, medicines, blog">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
@@ -27,7 +27,7 @@
 	<meta property="og:title" content="An interview with a pharmacist | Pharmacy Qabiliya"/>
 	<meta property="og:image" content="https://pharmqabiliya.github.io/img/blog/details/details-pic1.jpg"/>
 	<meta property="og:url" content="https://pharmqabiliya.github.io/an-interview-with-a-pharmacist.html"/>
-	<meta property="og:description" content="Explore the essential contributions of pharmacists to the health-system through this engaging interview with Yassin. Blog."/>
+	<meta property="og:description" content="Explore the essential contributions of pharmacists to the health-system through this engaging interview with Yassin."/>
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="en-US" />
         <meta property="og:updated_time" content="2025-02-20T12:00:00+00:00" />
@@ -38,7 +38,7 @@
 	<meta name="twitter:title" content="An interview with a pharmacist | Pharmacy Qabiliya" />
 	<meta name="twitter:image" content="https://pharmqabiliya.github.io/img/blog/details/details-pic1.jpg" />
 	<meta name="twitter:site" content="https://pharmqabiliya.github.io/an-interview-with-a-pharmacist.html" />
-	<meta name="twitter:description" content="Explore the essential contributions of pharmacists to the health-system through this engaging interview with Yassin. Blog." />
+	<meta name="twitter:description" content="Explore the essential contributions of pharmacists to the health-system through this engaging interview with Yassin." />
 
         <link rel="canonical" href="https://pharmqabiliya.github.io/an-interview-with-a-pharmacist.html" />
         <link rel="alternate" title="RSS Feed" href="https://pharmqabiliya.github.io/feed.xml" type="application/rss+xml" />
@@ -371,9 +371,7 @@ html {
 
 <center> <p > 
 <button onclick="textToSpeech()" id="speakBtn" title="Listen" class='fa' style="height: 5px; padding: 5px 5px; border:none; background:transparent; color:lightgray;"> &#xf01d; </button> &nbsp; 
-<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="height: 5px; padding: 5px 5px; border:none; background:transparent; color:lightgray;"> &#xf28c; </button> &nbsp; 
-<button onclick="pause()"  id="pauseBtn" title="Pause" class='fa' style="font-size:0%; height: 5px; padding: 5px 5px; border:none; background:transparent; color:transparent;"> &#xf04c; </button> &nbsp; 
-<button onclick="resume()"  id="resumeBtn" title="Resume" class='fa' style="font-size:0%; height: 5px; padding: 5px 5px; border:none; background:transparent; color:transparent;"> &#xf051; </button>
+<button onclick="cancel()" id="cancelBtn" title="Stop" class='fa' style="height: 5px; padding: 5px 5px; border:none; background:transparent; color:lightgray;"> &#xf28c; </button> 
 </p> </center>
 			    
 <p style="display:none;" id="text">An interview with a pharmacist. Explore the essential contributions of pharmacists to the health-system through this engaging interview with Yassin, a doctor of pharmacy from the University of Granada, Spain. 
@@ -420,7 +418,7 @@ I think the most difficult thing in pharmacy is communication, especially in ret
 <strong>How can someone learn more about career opportunities for pharmacists?</strong><br /><br /> Almost every sector has gone virtual, especially since the covid-19 pandemic. However, pharmacy has been one of the biggest laggards in terms of innovation and slow digital adoption.<br /> <br />
 <strong>When managing a pharmacy as a business, what are the most important aspects to consider?</strong><br /><br /> When running a pharmacy, it's important to ensure patients receive the best service and experience. Patients are the top priority in a pharmaceutical business, and it's important to maintain a strong relationship with them.<br /> <br />
 <strong>What advice would you give to a pharmacy student interested in a similar position in the future?</strong><br /><br />Keep an open mind and try to identify the problems patients face on a daily basis. That's the foundation of a startup's ideation process: identifying a problem and finding a scalable solution. I suggest that pharmacists and pharmacy students learn more about entrepreneurship and how to use technology to solve health problems.<br /> <br />
-<strong>What general advice would you give to a student interested in a career in pharmacy?</strong><br /><br /> I think the PharmD program is a very versatile degree. Becoming a pharmacist allows you to become an expert in medicine and opens the door to careers in consulting, entrepreneurship and more. It’s a fantastic career, no matter your interests! Btw, check out our free e-learning <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank" style="color: gray;"><u>app</u></a>.<br /> <br />
+<strong>What general advice would you give to a student interested in a career in pharmacy?</strong><br /><br /> I think the PharmD program is a very versatile degree. Becoming a pharmacist allows you to become an expert in medicine and opens the door to careers in consulting, entrepreneurship and more. It’s a fantastic career, no matter your interests! Btw, check out our e-learning <a href="app.html" rel="external nofollow noopener noreferrer" target="_blank" style="color: gray;"><u>app</u></a>.<br /> <br />
 <strong>Share a short story about a time you had a positive impact in your role as a pharmacist </strong><br /><br /> Dispensing prescriptions during the pandemic has been a highlight of my career as a pharmacist. I am confident that the large amount of medicines delivered has helped prevent the spread.</p>
         <br /> <br />                 
                         
@@ -582,6 +580,9 @@ I think the most difficult thing in pharmacy is communication, especially in ret
                     </div>
                 </div>
             </div>
+<br />  
+<div id="google_translate_element" style="float:right;" ></div> <br /> <br />
+			
             <div class="row">
                 <div class="col-lg-12">
                     <div class="footer__copyright">
@@ -731,22 +732,9 @@ function stop()
     speechSynthesis.cancel();
 }
 
-function pause()
-{
-    speechSynthesis.pause();
-}
-
-
-function resume()
-{
-    speechSynthesis.resume();
-}
 
 speakBtn.addEventListener('click', textToSpeech);
 cancelBtn.addEventListener('click', stop);
-pauseBtn.addEventListener('click', pause);
-resumeBtn.addEventListener('click', resume);
-
 
 </script>
 	
@@ -868,6 +856,44 @@ function myFunction() {
  }
 </style>
 
+
+	<script type="text/javascript">
+
+function googleTranslateElementInit() {
+
+ new google.translate.TranslateElement({pageLanguage: 'en', }, 'google_translate_element');
+
+        }
+
+</script>
+
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>
+iframe.skiptranslate {
+    visibility: hidden !important;
+}
+
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+body {
+    top: 0px !important;
+}
+.goog-te-gadget img {
+      display: none;
+    }
+
+   
+    .goog-te-combo {
+      background: transparent;
+      padding: 1px;
+      border-radius: 0px;
+     border-color: lightgray;
+     color: gray;
+    }
+</style>
+
+	
 </body>
 
 </html>
